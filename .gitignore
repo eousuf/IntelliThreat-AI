@@ -1,0 +1,14 @@
+# Virtual Environment
+.venv/
+
+# THE LARGE FILES (The "other" folder is the main culprit)
+other/
+data/raw/UNSW_NB15_training-set.csv
+
+# Generally ignore all large data files
+*.csv
+*.joblib
+*.pdf
+
+# Exception: If you WANT the small simulated logs on GitHub
+!data/raw/access_logs_simulated.csv
